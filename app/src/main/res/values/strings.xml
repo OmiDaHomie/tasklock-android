@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskLock</string>
+    <string name="accessibility_service_label">TaskLock App Blocker</string>
+    <string name="accessibility_service_description">Monitors foreground app launches to block distracting apps until all of today\'s tasks are completed. TaskLock does not read or collect personal screen content.</string>
+</resources>
